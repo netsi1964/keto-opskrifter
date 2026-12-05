@@ -50,10 +50,10 @@ Brødet er særligt velegnet til personer med type 2-diabetes, da det har et meg
 1. Forvarm ovnen til **220°C over/undervarme**, og smør rugbrødsformen grundigt.
 
 ### Våde ingredienser
-2. Rør **3 æg**, **90 g flødeost**, **85 g fintrevet cheddar**, **1½ spsk creme fraiche**, **2¼ tsk æblecidereddike** og **½ spsk kulør** sammen i en skål, indtil massen er ensartet og cremet.
+2. Rør æg, flødeost, fintrevet cheddar, creme fraiche, æblecidereddike og kulør sammen i en skål, indtil massen er ensartet og cremet.
 
 ### Tørre ingredienser
-3. Bland **70 g græskarkerner**, **75 g solsikkekerner**, **50 g hørfrø**, **40 g sesamfrø**, **1¼ spsk fiberHUSK**, **1½ tsk bagepulver** og **¾ tsk salt** grundigt i en anden skål.
+3. Bland græskarkerner, solsikkekerner, hørfrø, sesamfrø, fiberHUSK, bagepulver og salt grundigt i en anden skål.
 
 ### Samling
 4. Rør de tørre ingredienser i de våde ingredienser. Dejen bliver tæt og kompakt.

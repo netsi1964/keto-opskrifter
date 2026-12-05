@@ -57,7 +57,7 @@ De er perfekte til morgenmad, frokost eller som en sund snack på farten.
 
 ### Formning og bagning
 
-1. Form 6 boller og placer dem på bagepladen.  
+1. Del dejen i det valgte antal boller, og placer dem på bagepladen.
 2. Bag ved 180 °C varmluft i 25–30 minutter, indtil de er gyldne.  
 
 ### Afkøling

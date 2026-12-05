@@ -69,7 +69,7 @@ De keto-venlige scones blev ikke som klassiske scones i formen – de ligner mer
 1. Bland mandelmel, kokosmel, bagepulver, salt og evt. sødning og krydderi i en skål.
 2. Pisk æg sammen med smeltet smør og creme fraiche.
 3. Rør det hele sammen og lad dejen hvile 5 minutter.
-4. Form 6 små, flade boller og læg dem på den ene side af bagepapiret.
+4. Form små, flade boller og læg dem på den ene side af bagepapiret.
 
 ---
 
@@ -78,7 +78,7 @@ De keto-venlige scones blev ikke som klassiske scones i formen – de ligner mer
 2. Smuldr smørret i, til det ligner rasp.
 3. Pisk æg og mælk sammen og tilsæt det.
 4. Rør kun lige til dejen samler sig.
-5. Form 6–8 runde scones og læg dem på den anden side af bagepapiret.
+5. Form runde scones og læg dem på den anden side af bagepapiret.
 
 ---
 

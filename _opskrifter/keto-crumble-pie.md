@@ -48,19 +48,19 @@ Den er nem at bage, og resultatet bliver en sprød og gylden topping over et saf
 ### Forberedelser
 
 1. **00:00** Tænd ovnen på **180 °C varmluft**.  
-2. **00:01** Tag **50 g smør** ud af køleskabet, så det bliver lidt blødere.  
+2. **00:01** Tag smørret ud af køleskabet, så det bliver lidt blødere.
 3. **00:03** Find et **ildfast fad (ca. 18×18 cm)** og sæt det klar.  
 
 ### Fyldet
 
-1. **00:04** Kom **200 g bær** i fadet.  
-2. **00:05** Drys med **1 spsk Sukrin Gold**, **1 tsk vaniljeekstrakt**, **½ tsk kanel** og evt. **1 tsk chiafrø**.  
+1. **00:04** Kom bærrene i fadet.
+2. **00:05** Drys med sødemidlet til fyldet, vaniljeekstrakt, kanel og evt. chiafrø.
 3. **00:06** Vend det hele sammen, så bærrene dækkes jævnt.  
 
 ### Crumble
 
-1. **00:07** Kom i en skål: **60 g mandelmel**, **40 g hakkede nødder**, **1 spsk Sukrin Gold**, **½ tsk kanel** og **1 nip salt**.  
-2. **00:09** Tilsæt **50 g smør** (i tern).  
+1. **00:07** Bland mandelmel, hakkede nødder, sødemidlet til crumblen, kanel og salt i en skål.
+2. **00:09** Tilsæt smørret i tern.
 3. **00:10** Gnid smørret ind med fingrene, til dejen ligner groft sand med små klumper.  
 
 ### Samling og bagning

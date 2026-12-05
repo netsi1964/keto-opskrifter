@@ -37,7 +37,7 @@ En lys, mild brownie uden kakaopulver – med et lille bittert kick fra kaffe, s
 5. Tilsæt mandelmel og salt. Rør til en ensartet dej.
 6. Hæld i en lille bageform (ca. 15×15 cm) med bagepapir.
 7. Bag i **18-20 minutter** – tjek med tandstik.
-8. Afkøl og skær i **6 stykker**.
+8. Lad brownien køle af, og skær den i det valgte antal stykker.
 
 ## Tips
 

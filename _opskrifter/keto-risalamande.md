@@ -36,13 +36,13 @@ Desserten har et lavt indhold af kulhydrater og et højt indhold af fedt og prot
 
 ## Fremgangsmåde
 
-1. Kom **200 g hytteost** i en skål og blend den helt glat med stavblender eller blender.
+1. Kom hytteosten i en skål, og blend den helt glat med stavblender eller blender.
 
-2. Flæk **1 vaniljestang**, skrab kornene ud, og rør dem sammen med hytteosten sammen med **30–40 g Sukrin Melis** eller EASIS Perfect Fit.
+2. Flæk vaniljestangen, og skrab kornene ud. Rør vaniljekornene eller vaniljeerstatningen i hytteosten sammen med sødemidlet.
 
-3. Hak **40 g mandler** groft og vend dem i hytteostblandingen.
+3. Hak mandlerne groft, og vend dem i hytteostblandingen.
 
-4. Pisk **2 dl piskefløde** til let og blødt skum i en anden skål.
+4. Pisk fløden til let og blødt skum i en anden skål.
 
 5. Vend forsigtigt flødeskummet i hytteostmassen ad flere omgange, så desserten forbliver luftig.
 

@@ -34,7 +34,7 @@ servings: 3
    Vend flødeskummet forsigtigt i den blendede avocado, til det er ensartet. Smag til med evt. lidt mere sødemiddel.
 
 4. **Anretning**  
-   Fordel cremen i 3 små dessertglas. Top med de grofthakkede valnødder.
+   Fordel cremen i små dessertglas. Top med de grofthakkede valnødder.
 
 5. **Servering og nydelse**  
    Server straks – gerne let afkølet.  
