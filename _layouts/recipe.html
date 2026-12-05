@@ -54,7 +54,7 @@ layout: default
                 <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
                 </svg>
-                <span>Portioner: {{ page.servings }}</span>
+                <span>Original: {{ page.servings }} {{ page.servings_unit | default: 'portioner' }}</span>
             </div>
             {% endif %}
 
@@ -67,7 +67,7 @@ layout: default
         </div>
     </header>
 
-    <div class="prose prose-lg max-w-none">
+    <div class="recipe-body prose prose-lg max-w-none">
         {{ content }}
     </div>
 
@@ -106,6 +106,8 @@ layout: default
   </article>
 </div>
 
+<script src="{{ '/assets/js/recipe-portions.js' | relative_url }}" defer></script>
+
 <style>
 .recipe-detail {
   max-width: 800px;
@@ -135,5 +137,90 @@ layout: default
 .back-icon {
   width: 20px;
   height: 20px;
+}
+
+.recipe-portions[hidden],
+.recipe-portions [hidden] {
+  display: none;
+}
+
+.recipe-portions {
+  margin: 0.75rem 0 1.25rem;
+  padding: 0.75rem;
+  border: 1px solid #d6d3d1;
+  border-radius: 0.75rem;
+  line-height: 1.4;
+}
+
+.recipe-portions__controls,
+.recipe-portions__stepper {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.recipe-portions__controls {
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.recipe-portions label {
+  font-weight: 600;
+}
+
+.recipe-portions button,
+.recipe-portions input {
+  min-height: 44px;
+  min-width: 44px;
+  font: inherit;
+  color: inherit;
+  border: 1px solid #a8a29e;
+  border-radius: 0.5rem;
+  background: transparent;
+}
+
+.recipe-portions input {
+  width: 4rem;
+  text-align: center;
+  appearance: textfield;
+}
+
+.recipe-portions input::-webkit-inner-spin-button,
+.recipe-portions input::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
+.recipe-portions button {
+  cursor: pointer;
+}
+
+.recipe-portions button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.recipe-portions :is(input, button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.recipe-portions__reset {
+  padding: 0 0.6rem;
+}
+
+.recipe-portions .recipe-portions__note {
+  margin: 0.6rem 0 0;
+  font-size: 0.85em;
+}
+
+.recipe-portions__status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 </style>

@@ -16,13 +16,15 @@ Kyllingebrystet brunes først, så det får smag, og simrer derefter færdigt i 
 
 ## Ingredienser
 
-- 400 g kyllingebryst
-- 100 g porre, renset vægt
-- 20 g smør
-- 150 ml piskefløde, 38 %
-- 1 lille fed hvidløg, ca. 3 g, finthakket
-- ½ tsk tørret timian
-- Fintrevet skal af ½ citron
+{% include portion-picker.html %}
+
+- <span data-recipe-amount>400</span> g kyllingebryst
+- <span data-recipe-amount>100</span> g porre, renset vægt
+- <span data-recipe-amount>20</span> g smør
+- <span data-recipe-amount>150</span> ml piskefløde, 38 %
+- <span data-recipe-amount>1</span> lille fed hvidløg, ca. <span data-recipe-amount>3</span> g, finthakket
+- <span data-recipe-amount>½</span> tsk tørret timian
+- Fintrevet skal af <span data-recipe-amount>½</span> citron
 - Salt og friskkværnet peber
 - Evt. lidt frisk persille til servering
 

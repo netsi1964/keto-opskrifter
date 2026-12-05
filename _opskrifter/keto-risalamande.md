@@ -7,6 +7,7 @@ tags: [jul, dessert, keto, risalamande, jul, sukkerfri, glutenfri, diabetesvenli
 image: assets/images/keto-risalamande.JPG
 image_alt: Keto risalamande
 image_caption: Cremet og klassisk keto risalamande
+servings: 3
 ---
 
 # Keto risalamande
@@ -17,12 +18,14 @@ Desserten har et lavt indhold af kulhydrater og et højt indhold af fedt og prot
 
 ## Ingredienser
 
-- **200 g** hytteost 4 %  
-- **2 dl** piskefløde 38 %  
-- **30–40 g** Sukrin Melis eller EASIS Perfect Fit  
-- **1** vaniljestang (kornene)  
-  *eller* **1½ tsk** sukkerfri vaniljeerstatning  
-- **40 g** mandler, grofthakkede  
+{% include portion-picker.html %}
+
+- **<span data-recipe-amount>200</span> g** hytteost 4 %
+- **<span data-recipe-amount>2</span> dl** piskefløde 38 %
+- **<span data-recipe-amount>30–40</span> g** Sukrin Melis eller EASIS Perfect Fit
+- **<span data-recipe-amount>1</span>** vaniljestang (kornene)<br>
+  *eller* **<span data-recipe-amount>1½</span> tsk** sukkerfri vaniljeerstatning
+- **<span data-recipe-amount>40</span> g** mandler, grofthakkede
 
 ## Redskaber
 - 2 skåle  

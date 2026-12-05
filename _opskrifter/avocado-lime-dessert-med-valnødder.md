@@ -6,16 +6,19 @@ tags: [dessert, keto, lavkarbo, avocado, lime, valnødder, diabetesvenlig]
 image: assets/images/avocado-lime-dessert-med-valnødder.jpg
 image_alt: Avocado-lime dessert med valnødder
 image_caption: Avocado-lime dessert med valnødder
+servings: 3
 ---
 
-## Ingredienser (3 personer)
+## Ingredienser
 
-- 1 moden avocado (ca. 150 g uden skal og sten)
-- 2 dl piskefløde
-- 15 dråber Hermesetas (flydende sødemiddel)
-- 1½ tsk vaniljepulver
-- Saft af ½ økologisk lime
-- 30 g valnødder (grofthakkede, ca. 10 g pr. person)
+{% include portion-picker.html %}
+
+- <span data-recipe-amount>1</span> moden avocado (ca. <span data-recipe-amount>150</span> g uden skal og sten)
+- <span data-recipe-amount>2</span> dl piskefløde
+- <span data-recipe-amount>15</span> dråber Hermesetas (flydende sødemiddel)
+- <span data-recipe-amount>1½</span> tsk vaniljepulver
+- Saft af <span data-recipe-amount>½</span> økologisk lime
+- <span data-recipe-amount>30</span> g valnødder (grofthakkede, ca. 10 g pr. person)
 
 ---
 

@@ -7,6 +7,8 @@ tags: [brød, bagt, morgenmad, frokost, grundopskrift, glutenfri, madpakke, frys
 image: assets/images/keto-rugbrod.jpg
 image_alt: Keto-venligt rugbrød
 image_caption: Saftigt og mættende keto-venligt rugbrød
+servings: 1
+servings_unit: brød
 ---
 
 # Keto-venligt Rugbrød
@@ -15,15 +17,17 @@ Et saftigt og lækkert keto-venligt rugbrød, der er perfekt til både morgenmad
 
 ## Ingredienser
 
-- **200g** mandler
-- **100g** hørfrø
-- **100g** solsikkekerner
-- **50g** chiafrø
-- **4** æg
-- **2 dl** vand
-- **1 spsk** æblecidereddike
-- **1 tsk** salt
-- **1 tsk** bagepulver
+{% include portion-picker.html %}
+
+- **<span data-recipe-amount>200</span> g** mandler
+- **<span data-recipe-amount>100</span> g** hørfrø
+- **<span data-recipe-amount>100</span> g** solsikkekerner
+- **<span data-recipe-amount>50</span> g** chiafrø
+- **<span data-recipe-amount>4</span>** æg
+- **<span data-recipe-amount>2</span> dl** vand
+- **<span data-recipe-amount>1</span> spsk** æblecidereddike
+- **<span data-recipe-amount>1</span> tsk** salt
+- **<span data-recipe-amount>1</span> tsk** bagepulver
 
 ## Fremgangsmåde
 

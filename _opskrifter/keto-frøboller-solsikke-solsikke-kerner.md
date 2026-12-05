@@ -7,6 +7,8 @@ tags: [brød, bagt, morgenmad, frokost, glutenfri, fryseegnet, fiber, nem, æg, 
 image: assets/images/69B69550-8FD7-4F43-ABE0-98317CFA6A87.png
 image_alt: Friskbagte keto-frøboller på bageplade
 image_caption: Lune keto-frøboller bagt med solsikke- og græskarkerner
+servings: 6
+servings_unit: boller
 ---
 
 > Opskriften er inspireret af klassiske keto-boller, men tilpasset med solsikke- og græskarkerner for en fyldig og nøddet smag.
@@ -20,19 +22,21 @@ De er perfekte til morgenmad, frokost eller som en sund snack på farten.
 
 ## Ingrediensliste
 
+{% include portion-picker.html %}
+
 ### Tørre ingredienser
 
-- 80 g solsikkekerner (blend til mel)  
-- 40 g græskarkerner (blend til mel)  
-- 1½ spsk Fiber Husk (psyllium-frøskaller)  
-- 2 tsk bagepulver  
-- 1 tsk salt  
+- <span data-recipe-amount>80</span> g solsikkekerner (blend til mel)
+- <span data-recipe-amount>40</span> g græskarkerner (blend til mel)
+- <span data-recipe-amount>1½</span> spsk Fiber Husk (psyllium-frøskaller)
+- <span data-recipe-amount>2</span> tsk bagepulver
+- <span data-recipe-amount>1</span> tsk salt
 
 ### Våde ingredienser
 
-- 2 æg  
-- 1,25 dl cremefraiche eller græsk yoghurt (10 %)  
-- (valgfrit) 1 spsk olivenolie eller smør  
+- <span data-recipe-amount>2</span> æg
+- <span data-recipe-amount>1,25</span> dl cremefraiche eller græsk yoghurt (10 %)
+- (valgfrit) <span data-recipe-amount>1</span> spsk olivenolie eller smør
 
 ---
 

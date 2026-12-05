@@ -1,0 +1,20 @@
+<div class="recipe-portions" data-portion-control
+     data-original-servings="{{ page.servings | escape }}" hidden>
+  <div class="recipe-portions__controls">
+    <label for="recipe-servings">Antal {{ page.servings_unit | default: 'portioner' }}</label>
+    <div class="recipe-portions__stepper">
+      <button type="button" data-portion-step="-1" aria-label="Mindsk antal">−</button>
+      <input id="recipe-servings" type="number" min="1" max="99" step="1"
+             inputmode="numeric" value="{{ page.servings }}" aria-describedby="recipe-serving-info">
+      <button type="button" data-portion-step="1" aria-label="Øg antal">+</button>
+    </div>
+    <button class="recipe-portions__reset" type="button" data-portion-reset>Nulstil</button>
+  </div>
+  {% if page.servings_note %}
+  <p class="recipe-portions__note">{{ page.servings_note | escape }}</p>
+  {% endif %}
+  <p id="recipe-serving-info" class="recipe-portions__note" data-portion-note hidden>
+    Brug de tilpassede mængder i listen. Tal i fremgangsmåden og samlet næringsindhold er for den oprindelige opskrift.
+  </p>
+  <span class="recipe-portions__status" role="status" data-portion-status></span>
+</div>

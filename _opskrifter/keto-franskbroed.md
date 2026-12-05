@@ -7,6 +7,8 @@ tags: [brød, bagt, morgenmad, frokost, grundopskrift, glutenfri, fryseegnet, fi
 image: assets/images/keto-franskbroed.png
 image_alt: Friskbagt keto-venligt franskbrød med kerner
 image_caption: Luftigt og saftigt keto-venligt franskbrød med kerner
+servings: 1
+servings_unit: brød
 ---
 
 > Denne opskrift er inspireret af [keto bollerne fra Ketoliv.dk](https://ketoliv.dk/laekre-keto-boller/), tilpasset som franskbrød bagt i form.
@@ -19,22 +21,24 @@ Dette keto-franskbrød er perfekt som erstatning for almindeligt hvedebrød. Det
 
 ## Ingrediensliste
 
+{% include portion-picker.html %}
+
 ### Tørre ingredienser
 
-- **50 g** mandelmel
-- **40 g** solsikkekerner (blend til mel)
-- **40 g** græskarkerner (blend til mel)
-- **20 g** hørfrø (blend til mel)
-- **3 spsk** Fiber Husk (psyllium-frøskaller)
-- **2 tsk** bagepulver
-- **1 tsk** salt
+- **<span data-recipe-amount>50</span> g** mandelmel
+- **<span data-recipe-amount>40</span> g** solsikkekerner (blend til mel)
+- **<span data-recipe-amount>40</span> g** græskarkerner (blend til mel)
+- **<span data-recipe-amount>20</span> g** hørfrø (blend til mel)
+- **<span data-recipe-amount>3</span> spsk** Fiber Husk (psyllium-frøskaller)
+- **<span data-recipe-amount>2</span> tsk** bagepulver
+- **<span data-recipe-amount>1</span> tsk** salt
 
 ### Våde ingredienser
 
-- **4** æg
-- **200 g** creme fraiche (eller græsk yoghurt 10 %)
-- **1 spsk** æblecidereddike
-- **2 dl** kogende vand
+- **<span data-recipe-amount>4</span>** æg
+- **<span data-recipe-amount>200</span> g** creme fraiche (eller græsk yoghurt 10 %)
+- **<span data-recipe-amount>1</span> spsk** æblecidereddike
+- **<span data-recipe-amount>2</span> dl** kogende vand
 
 ## Fremgangsmåde
 

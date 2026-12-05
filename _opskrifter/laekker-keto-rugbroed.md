@@ -7,6 +7,8 @@ tags: [brød, bagt, morgenmad, frokost, grundopskrift, glutenfri, madpakke, frys
 image: assets/images/laekker-keto-rugbrod.jpg
 image_alt: Lækker keto rugbrød
 image_caption: Saftigt og mættende keto rugbrød med kerner
+servings: 1
+servings_unit: brød
 ---
 
 # Lækker keto rugbrød
@@ -17,22 +19,24 @@ Brødet er særligt velegnet til personer med type 2-diabetes, da det har et meg
 
 ## Ingredienser
 
+{% include portion-picker.html %}
+
 ### Tørre ingredienser
-- **70 g** græskarkerner  
-- **75 g** solsikkekerner  
-- **50 g** hørfrø  
-- **40 g** sesamfrø  
-- **1¼ spsk** fiberHUSK  
-- **1½ tsk** bagepulver  
-- **¾ tsk** fint salt  
+- **<span data-recipe-amount>70</span> g** græskarkerner
+- **<span data-recipe-amount>75</span> g** solsikkekerner
+- **<span data-recipe-amount>50</span> g** hørfrø
+- **<span data-recipe-amount>40</span> g** sesamfrø
+- **<span data-recipe-amount>1¼</span> spsk** fiberHUSK
+- **<span data-recipe-amount>1½</span> tsk** bagepulver
+- **<span data-recipe-amount>¾</span> tsk** fint salt
 
 ### Våde ingredienser
-- **3** æg  
-- **90 g** flødeost naturel  
-- **85 g** cheddar, fintrevet  
-- **1½ spsk** creme fraiche  
-- **2¼ tsk** æblecidereddike  
-- **½ spsk** kulør  
+- **<span data-recipe-amount>3</span>** æg
+- **<span data-recipe-amount>90</span> g** flødeost naturel
+- **<span data-recipe-amount>85</span> g** cheddar, fintrevet
+- **<span data-recipe-amount>1½</span> spsk** creme fraiche
+- **<span data-recipe-amount>2¼</span> tsk** æblecidereddike
+- **<span data-recipe-amount>½</span> spsk** kulør
 
 ## Redskaber
 - 2 skåle (én til våde ingredienser og én til tørre)

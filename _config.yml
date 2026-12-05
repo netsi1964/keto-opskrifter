@@ -51,6 +51,7 @@ exclude:
   - package-lock.json
   - README.md
   - tailwind.config.js
+  - tests
 
 # Include in processing
 include:

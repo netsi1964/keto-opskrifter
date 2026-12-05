@@ -207,4 +207,10 @@ Markdown er et let markup sprog designet til at være nemt at læse og skrive.
   - Skrive opskrifter
   - Dokumentation
   - Formatering af tekst
-- [Markdown Guide](https://www.markdownguide.org/) 
+- [Markdown Guide](https://www.markdownguide.org/)
+### Portionsvælger på nye opskrifter
+
+- Tilføj `servings: 4` (opskriftens oprindelige antal) til opskriftens front matter. Brug evt. `servings_unit: boller`, `brød` eller `stykker`. Standard er portioner.
+- Indsæt `{% include portion-picker.html %}` på sin egen linje lige under overskriften for ingredienser, med blanke linjer før og efter.
+- Omslut kun mængdetallet med `<span data-recipe-amount>200</span>`, fx `- <span data-recipe-amount>200</span> g hytteost 4 %`. Markér også intervaller og brøker (fx `30–40` eller `1½`), men ikke fedtprocent, mængde pr. person eller tal i fremgangsmåden.
+- Kør `node --test tests/recipe-portions.test.cjs` for at teste skaleringen og opskrifternes opsætning.

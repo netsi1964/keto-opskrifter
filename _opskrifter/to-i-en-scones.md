@@ -7,6 +7,9 @@ tags: [scones, bagværk, keto, ikke-keto, brunch, morgenmad, kaffebord, low-carb
 image: assets/images/to-i-en-scones.jpg
 image_alt: To typer scones – keto og klassisk
 image_caption: De keto-venlige scones blev mere som små pandekager – men smagte godt.
+servings: 6
+servings_unit: scones
+servings_note: Antallet gælder pr. variant. Den klassiske version kan give lidt flere, alt efter størrelse.
 ---
 
 ## Introduktion
@@ -19,35 +22,37 @@ De keto-venlige scones blev ikke som klassiske scones i formen – de ligner mer
 
 ## Ingredienser
 
-### 🟩 Keto Scones (ca. 6 stk)
+{% include portion-picker.html %}
 
-- 2 dl mandelmel (ikke affedtet)
-- 1 spsk kokosmel
-- 1 tsk bagepulver
-- 1 knsp salt
-- 2 spsk Sukrin Gold (kan udelades)
-- 2 æg
-- 50 g smør (smeltet og let afkølet)
-- 2 spsk creme fraiche (eller græsk yoghurt)
+### 🟩 Keto Scones
+
+- <span data-recipe-amount>2</span> dl mandelmel (ikke affedtet)
+- <span data-recipe-amount>1</span> spsk kokosmel
+- <span data-recipe-amount>1</span> tsk bagepulver
+- <span data-recipe-amount>1</span> knsp salt
+- <span data-recipe-amount>2</span> spsk Sukrin Gold (kan udelades)
+- <span data-recipe-amount>2</span> æg
+- <span data-recipe-amount>50</span> g smør (smeltet og let afkølet)
+- <span data-recipe-amount>2</span> spsk creme fraiche (eller græsk yoghurt)
 
 **Valgfrit:**
-- 1 tsk vaniljepulver eller kanel
-- 20 g mørk chokolade (min. 85 %) eller lidt bær
+- <span data-recipe-amount>1</span> tsk vaniljepulver eller kanel
+- <span data-recipe-amount>20</span> g mørk chokolade (min. 85 %) eller lidt bær
 
 ---
 
-### 🟦 Klassiske Scones (ca. 6–8 stk)
+### 🟦 Klassiske Scones
 
-- 250 g hvedemel
-- 2 tsk bagepulver
-- ½ tsk salt
-- 2 spsk sukker
-- 75 g smør (koldt, i tern)
-- 1 æg
-- 1 dl letmælk
+- <span data-recipe-amount>250</span> g hvedemel
+- <span data-recipe-amount>2</span> tsk bagepulver
+- <span data-recipe-amount>½</span> tsk salt
+- <span data-recipe-amount>2</span> spsk sukker
+- <span data-recipe-amount>75</span> g smør (koldt, i tern)
+- <span data-recipe-amount>1</span> æg
+- <span data-recipe-amount>1</span> dl letmælk
 
 **Valgfrit:**
-- 1 tsk vaniljesukker
+- <span data-recipe-amount>1</span> tsk vaniljesukker
 - Lidt rosiner eller chokoladestykker
 
 ---

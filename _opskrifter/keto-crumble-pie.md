@@ -7,6 +7,7 @@ tags: [dessert, bagt, keto, lavkulhydrat, bær, sukkerfri, glutenfri, nødder, h
 image: assets/images/keto-crumble-pie.png
 image_alt: Keto crumble pie med bær og sprød nøddecrumble
 image_caption: Lun keto crumble pie med bær, bagt uden sukker
+servings: 4
 ---
 
 > En klassisk crumble pie i keto-version — sød, sprød og helt uden sukker.  
@@ -21,22 +22,24 @@ Den er nem at bage, og resultatet bliver en sprød og gylden topping over et saf
 
 ## Ingrediensliste
 
+{% include portion-picker.html %}
+
 ### Fyld
 
-- 200 g blandede bær (fx blåbær, hindbær eller brombær)  
-- 1 spsk Sukrin Gold eller erythritol  
-- 1 tsk vaniljeekstrakt  
-- ½ tsk kanel  
-- 1 tsk chiafrø (valgfrit, for tykkere konsistens)  
+- <span data-recipe-amount>200</span> g blandede bær (fx blåbær, hindbær eller brombær)
+- <span data-recipe-amount>1</span> spsk Sukrin Gold eller erythritol
+- <span data-recipe-amount>1</span> tsk vaniljeekstrakt
+- <span data-recipe-amount>½</span> tsk kanel
+- <span data-recipe-amount>1</span> tsk chiafrø (valgfrit, for tykkere konsistens)
 
 ### Crumble
 
-- 60 g mandelmel (ikke fedtreduceret)  ([* - tip til at lave mel selv](https://netsi1964.github.io/keto-opskrifter/blog/lav-dit-eget-keto-mel/))
-- 40 g hakkede nødder (fx mandler, valnødder eller pecan)  
-- 50 g smør (koldt, i tern)  
-- 1 spsk Sukrin Gold eller erythritol  
-- ½ tsk kanel  
-- 1 nip salt  
+- <span data-recipe-amount>60</span> g mandelmel (ikke fedtreduceret)  ([* - tip til at lave mel selv](https://netsi1964.github.io/keto-opskrifter/blog/lav-dit-eget-keto-mel/))
+- <span data-recipe-amount>40</span> g hakkede nødder (fx mandler, valnødder eller pecan)
+- <span data-recipe-amount>50</span> g smør (koldt, i tern)
+- <span data-recipe-amount>1</span> spsk Sukrin Gold eller erythritol
+- <span data-recipe-amount>½</span> tsk kanel
+- <span data-recipe-amount>1</span> nip salt
 
 ---
 

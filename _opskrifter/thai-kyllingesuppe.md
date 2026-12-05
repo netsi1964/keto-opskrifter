@@ -7,6 +7,7 @@ tags: [suppe, kylling, thailandsk, asiatisk, kokosmælk, nem, aftensmad, frokost
 image: assets/images/thai-kyllingesuppe.jpg
 image_alt: Thai Kyllingesuppe med Kokosmælk
 image_caption: Cremet og smagfuld Thai Kyllingesuppe
+servings: 6
 ---
 
 # Thai Kyllingesuppe med Kokosmælk
@@ -15,21 +16,23 @@ En utrolig smagfuld og nem thailandsk kyllingesuppe, der er både mættende og k
 
 ## Ingredienser
 
+{% include portion-picker.html %}
+
 | Mængde | Ingrediens | Noter |
 |--------|------------|-------|
-| 2 spsk | Avocadoolie | eller anden neutral olie |
-| 1/2 kop | Hakket løg | ca. 1 lille løg |
-| 6 fed | Hakket hvidløg | |
-| 2 spsk | Ingefærpasta | |
-| 1 spsk | Citrongræspasta | |
-| 1/2 kop | Revne gulerødder | |
-| 225 g | Skivede champignoner | |
-| 6 stk | Kyllingelårfileter | udbenede, skindfrie, skåret i tern |
-| 2 kopper | Kyllingebouillon | |
-| 1 dåse | Fuldfed kokosmælk | ca. 400ml |
-| 3 spsk | Fiskesauce | |
-| 3 spsk | Limesaft | friskpresset er bedst |
-| 2 tsk | Thailandsk rød karrypasta | |
+| <span data-recipe-amount>2</span> spsk | Avocadoolie | eller anden neutral olie |
+| <span data-recipe-amount>1/2</span> kop | Hakket løg | ca. <span data-recipe-amount>1</span> lille løg |
+| <span data-recipe-amount>6</span> fed | Hakket hvidløg | |
+| <span data-recipe-amount>2</span> spsk | Ingefærpasta | |
+| <span data-recipe-amount>1</span> spsk | Citrongræspasta | |
+| <span data-recipe-amount>1/2</span> kop | Revne gulerødder | |
+| <span data-recipe-amount>225</span> g | Skivede champignoner | |
+| <span data-recipe-amount>6</span> stk | Kyllingelårfileter | udbenede, skindfrie, skåret i tern |
+| <span data-recipe-amount>2</span> kopper | Kyllingebouillon | |
+| <span data-recipe-amount>1</span> dåse | Fuldfed kokosmælk | ca. <span data-recipe-amount>400</span> ml |
+| <span data-recipe-amount>3</span> spsk | Fiskesauce | |
+| <span data-recipe-amount>3</span> spsk | Limesaft | friskpresset er bedst |
+| <span data-recipe-amount>2</span> tsk | Thailandsk rød karrypasta | |
 | efter behov | Frisk koriander | til pynt |
 
 ## Fremgangsmåde

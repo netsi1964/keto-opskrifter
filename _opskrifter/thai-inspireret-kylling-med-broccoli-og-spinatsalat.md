@@ -6,40 +6,43 @@ tags: [keto, kylling, asiatisk, nem, aftensmad, low-carb, spinat, broccoli, fami
 image: assets/images/A0224DDE-E363-4076-A771-E6907E846258.png
 image_alt: Thai-inspireret kylling med broccoli og spinatsalat
 image_caption: Keto-venlig hovedret der også passer til resten af familien
+servings: 3
 ---
 
 
-## Ingredienser (3 personer)
+## Ingredienser
+
+{% include portion-picker.html %}
 
 ### 🐔 Kylling
-- 500 g kyllingebryst i strimler  
-- 2 spsk kokosolie eller olivenolie  
-- 1 spsk friskrevet ingefær  
-- 1 fed hvidløg, presset  
-- 2 spsk sojasauce (tamari for keto)  
-- 1 spsk fiskesauce (valgfrit)  
-- 1 tsk limesaft  
-- 1 lille tsk Sukrin Gold eller anden keto-venlig sødning  
+- <span data-recipe-amount>500</span> g kyllingebryst i strimler
+- <span data-recipe-amount>2</span> spsk kokosolie eller olivenolie
+- <span data-recipe-amount>1</span> spsk friskrevet ingefær
+- <span data-recipe-amount>1</span> fed hvidløg, presset
+- <span data-recipe-amount>2</span> spsk sojasauce (tamari for keto)
+- <span data-recipe-amount>1</span> spsk fiskesauce (valgfrit)
+- <span data-recipe-amount>1</span> tsk limesaft
+- <span data-recipe-amount>1</span> lille tsk Sukrin Gold eller anden keto-venlig sødning
 - Frisk chili eller chiliflager (valgfrit)
 
 ### 🥦 Broccoli (wokstegt)
-- 250–300 g broccoli i små buketter  
-- 1 spsk sesamolie  
-- 1 spsk sojasauce  
-- 1 tsk sesamfrø  
-- 1-2 spsk vand (valgfrit, til damp)
+- <span data-recipe-amount>250–300</span> g broccoli i små buketter
+- <span data-recipe-amount>1</span> spsk sesamolie
+- <span data-recipe-amount>1</span> spsk sojasauce
+- <span data-recipe-amount>1</span> tsk sesamfrø
+- <span data-recipe-amount>1-2</span> spsk vand (valgfrit, til damp)
 
 ### 🥗 Spinatsalat (keto)
-- 60 g frisk babyspinat  
-- ½ agurk i tynde skiver  
-- ½ rød peber i strimler  
-- 1 spsk olivenolie  
-- 1 tsk limesaft  
-- 1 spsk ristede solsikkekerner eller sesamfrø  
+- <span data-recipe-amount>60</span> g frisk babyspinat
+- <span data-recipe-amount>½</span> agurk i tynde skiver
+- <span data-recipe-amount>½</span> rød peber i strimler
+- <span data-recipe-amount>1</span> spsk olivenolie
+- <span data-recipe-amount>1</span> tsk limesaft
+- <span data-recipe-amount>1</span> spsk ristede solsikkekerner eller sesamfrø
 - Frisk koriander (valgfrit)
 
 ### 🍚 Til gæster (ikke-keto)
-- 150–200 g jasminris
+- <span data-recipe-amount>150–200</span> g jasminris
 
 ---
 

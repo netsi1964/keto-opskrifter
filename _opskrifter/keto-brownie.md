@@ -7,6 +7,8 @@ tags: [dessert, bagt, chokolade, keto, lavkarbo, sukkerfri, mejerifri, glutenfri
 image: assets/images/keto-brownie-kaffe.jpg
 image_alt: Keto-brownie med kaffe og mørk chokolade
 image_caption: Lysere keto-brownie med strejf af kaffe – uden kakaopulver og lav på kulhydrater
+servings: 6
+servings_unit: stykker
 ---
 
 # Keto-brownie uden kakaopulver (med kaffe)
@@ -15,14 +17,16 @@ En lys, mild brownie uden kakaopulver – med et lille bittert kick fra kaffe, s
 
 ## Ingredienser
 
-- **40g** mørk chokolade (85%)
-- **60ml** kokosolie (smeltet)
-- **25g** Sukrin Gold eller erythritol/stevia
-- **2** æg
-- **60g** mandelmel
-- **1 tsk** stærk kaffe (flydende eller ½ tsk instant)
-- **1 tsk** vaniljeekstrakt (valgfrit)
-- **¼ tsk** salt
+{% include portion-picker.html %}
+
+- **<span data-recipe-amount>40</span> g** mørk chokolade (85%)
+- **<span data-recipe-amount>60</span> ml** kokosolie (smeltet)
+- **<span data-recipe-amount>25</span> g** Sukrin Gold eller erythritol/stevia
+- **<span data-recipe-amount>2</span>** æg
+- **<span data-recipe-amount>60</span> g** mandelmel
+- **<span data-recipe-amount>1</span> tsk** stærk kaffe (flydende eller <span data-recipe-amount>½</span> tsk instant)
+- **<span data-recipe-amount>1</span> tsk** vaniljeekstrakt (valgfrit)
+- **<span data-recipe-amount>¼</span> tsk** salt
 
 ## Fremgangsmåde
 
