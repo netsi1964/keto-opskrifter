@@ -9,6 +9,20 @@ image_alt: Lækker keto rugbrød
 image_caption: Saftigt og mættende keto rugbrød med kerner
 servings: 1
 servings_unit: brød
+recipe_amounts:
+  graeskar: "70"
+  solsikke: "75"
+  hoerfroe: "50"
+  sesam: "40"
+  husk: "1¼"
+  bagepulver: "1½"
+  salt: "¾"
+  aeg: "3"
+  floedeost: "90"
+  cheddar: "85"
+  creme: "1½"
+  eddike: "2¼"
+  kuloer: "½"
 ---
 
 # Lækker keto rugbrød
@@ -22,21 +36,21 @@ Brødet er særligt velegnet til personer med type 2-diabetes, da det har et meg
 {% include portion-picker.html %}
 
 ### Tørre ingredienser
-- **<span data-recipe-amount>70</span> g** græskarkerner
-- **<span data-recipe-amount>75</span> g** solsikkekerner
-- **<span data-recipe-amount>50</span> g** hørfrø
-- **<span data-recipe-amount>40</span> g** sesamfrø
-- **<span data-recipe-amount>1¼</span> spsk** fiberHUSK
-- **<span data-recipe-amount>1½</span> tsk** bagepulver
-- **<span data-recipe-amount>¾</span> tsk** fint salt
+- **{% include recipe-amount.html key="graeskar" %} g** græskarkerner
+- **{% include recipe-amount.html key="solsikke" %} g** solsikkekerner
+- **{% include recipe-amount.html key="hoerfroe" %} g** hørfrø
+- **{% include recipe-amount.html key="sesam" %} g** sesamfrø
+- **{% include recipe-amount.html key="husk" %} spsk** fiberHUSK
+- **{% include recipe-amount.html key="bagepulver" %} tsk** bagepulver
+- **{% include recipe-amount.html key="salt" %} tsk** fint salt
 
 ### Våde ingredienser
-- **<span data-recipe-amount>3</span>** æg
-- **<span data-recipe-amount>90</span> g** flødeost naturel
-- **<span data-recipe-amount>85</span> g** cheddar, fintrevet
-- **<span data-recipe-amount>1½</span> spsk** creme fraiche
-- **<span data-recipe-amount>2¼</span> tsk** æblecidereddike
-- **<span data-recipe-amount>½</span> spsk** kulør
+- **{% include recipe-amount.html key="aeg" %}** æg
+- **{% include recipe-amount.html key="floedeost" %} g** flødeost naturel
+- **{% include recipe-amount.html key="cheddar" %} g** cheddar, fintrevet
+- **{% include recipe-amount.html key="creme" %} spsk** creme fraiche
+- **{% include recipe-amount.html key="eddike" %} tsk** æblecidereddike
+- **{% include recipe-amount.html key="kuloer" %} spsk** kulør
 
 ## Redskaber
 - 2 skåle (én til våde ingredienser og én til tørre)
@@ -45,15 +59,15 @@ Brødet er særligt velegnet til personer med type 2-diabetes, da det har et meg
 - Rugbrødsform (ca. 0,75–1 liter)
 - Ovn
 
-## Fremgangsmåde
+<h2 id="fremgangsmaade">Fremgangsmåde</h2>
 
 1. Forvarm ovnen til **220°C over/undervarme**, og smør rugbrødsformen grundigt.
 
 ### Våde ingredienser
-2. Rør æg, flødeost, fintrevet cheddar, creme fraiche, æblecidereddike og kulør sammen i en skål, indtil massen er ensartet og cremet.
+2. Rør {% include recipe-amount.html key="aeg" %} æg, {% include recipe-amount.html key="floedeost" %} g flødeost, {% include recipe-amount.html key="cheddar" %} g fintrevet cheddar, {% include recipe-amount.html key="creme" %} spsk creme fraiche, {% include recipe-amount.html key="eddike" %} tsk æblecidereddike og {% include recipe-amount.html key="kuloer" %} spsk kulør sammen i en skål, indtil massen er ensartet og cremet.
 
 ### Tørre ingredienser
-3. Bland græskarkerner, solsikkekerner, hørfrø, sesamfrø, fiberHUSK, bagepulver og salt grundigt i en anden skål.
+3. Bland {% include recipe-amount.html key="graeskar" %} g græskarkerner, {% include recipe-amount.html key="solsikke" %} g solsikkekerner, {% include recipe-amount.html key="hoerfroe" %} g hørfrø, {% include recipe-amount.html key="sesam" %} g sesamfrø, {% include recipe-amount.html key="husk" %} spsk fiberHUSK, {% include recipe-amount.html key="bagepulver" %} tsk bagepulver og {% include recipe-amount.html key="salt" %} tsk salt grundigt i en anden skål.
 
 ### Samling
 4. Rør de tørre ingredienser i de våde ingredienser. Dejen bliver tæt og kompakt.

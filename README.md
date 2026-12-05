@@ -212,7 +212,8 @@ Markdown er et let markup sprog designet til at være nemt at læse og skrive.
 
 - Tilføj `servings: 4` (opskriftens oprindelige antal) til opskriftens front matter. Brug evt. `servings_unit: boller`, `brød` eller `stykker`. Standard er portioner.
 - Indsæt `{% include portion-picker.html %}` på sin egen linje lige under overskriften for ingredienser, med blanke linjer før og efter.
-- Omslut kun mængdetallet med `<span data-recipe-amount>200</span>`, fx `- <span data-recipe-amount>200</span> g hytteost 4 %`. Markér også intervaller og brøker (fx `30–40` eller `1½`), men ikke fedtprocent eller mængde pr. person.
-- Skriv ingrediensmængder kun i ingredienslisten. Behold tider, temperaturer og praktiske mål i fremgangsmåden.
+- Angiv hver oprindelig ingrediensmængde som tekst i opskriftens front matter under `recipe_amounts:`, fx `hytteost: "200"`. Intervaller og brøker skrives fx som `"30–40"` og `"1½"`.
+- Vis mængden med `{% include recipe-amount.html key="hytteost" %}` både i ingredienslisten og i det relevante trin. Skriv enheden efter mængden, fx `g hytteost`. Genbrug samme nøgle samme sted i stedet for at skrive tallet igen.
+- Brug `<h2 id="fremgangsmaade">Fremgangsmåde</h2>` som mål for linket fra portionsvælgeren. Tider, temperaturer, formmål, fedtprocent og mængder pr. person skal ikke skaleres.
 - Ved næringstal for hele opskriften: Markér kun samlet gram eller kcal med fx `<span data-nutrition-total="1300">1.300</span>`. Lad procenter og værdier pr. portion, bolle, skive eller 100 g være uden markering. Vis det skalerede antal med fx `<span data-recipe-yield="portion|portioner">3 portioner</span>`.
 - Kør `node --test tests/recipe-portions.test.cjs` for at teste skaleringen og opskrifternes opsætning.

@@ -9,6 +9,16 @@ image_alt: Keto-brownie med kaffe og mørk chokolade
 image_caption: Lysere keto-brownie med strejf af kaffe – uden kakaopulver og lav på kulhydrater
 servings: 6
 servings_unit: stykker
+recipe_amounts:
+  chokolade: "40"
+  olie: "60"
+  soedning: "25"
+  aeg: "2"
+  mandelmel: "60"
+  kaffe: "1"
+  instant: "½"
+  vanilje: "1"
+  salt: "¼"
 ---
 
 # Keto-brownie uden kakaopulver (med kaffe)
@@ -19,22 +29,22 @@ En lys, mild brownie uden kakaopulver – med et lille bittert kick fra kaffe, s
 
 {% include portion-picker.html %}
 
-- **<span data-recipe-amount>40</span> g** mørk chokolade (85%)
-- **<span data-recipe-amount>60</span> ml** kokosolie (smeltet)
-- **<span data-recipe-amount>25</span> g** Sukrin Gold eller erythritol/stevia
-- **<span data-recipe-amount>2</span>** æg
-- **<span data-recipe-amount>60</span> g** mandelmel
-- **<span data-recipe-amount>1</span> tsk** stærk kaffe (flydende eller <span data-recipe-amount>½</span> tsk instant)
-- **<span data-recipe-amount>1</span> tsk** vaniljeekstrakt (valgfrit)
-- **<span data-recipe-amount>¼</span> tsk** salt
+- **{% include recipe-amount.html key="chokolade" %} g** mørk chokolade (85%)
+- **{% include recipe-amount.html key="olie" %} ml** kokosolie (smeltet)
+- **{% include recipe-amount.html key="soedning" %} g** Sukrin Gold eller erythritol/stevia
+- **{% include recipe-amount.html key="aeg" %}** æg
+- **{% include recipe-amount.html key="mandelmel" %} g** mandelmel
+- **{% include recipe-amount.html key="kaffe" %} tsk** stærk kaffe (flydende eller {% include recipe-amount.html key="instant" %} tsk instant)
+- **{% include recipe-amount.html key="vanilje" %} tsk** vaniljeekstrakt (valgfrit)
+- **{% include recipe-amount.html key="salt" %} tsk** salt
 
-## Fremgangsmåde
+<h2 id="fremgangsmaade">Fremgangsmåde</h2>
 
 1. Forvarm ovnen til **180°C**.
-2. Smelt chokoladen med kokosolie og rør kaffe i. Lad det køle lidt.
-3. Pisk æggene luftige med sødemiddel og vanilje.
+2. Smelt {% include recipe-amount.html key="chokolade" %} g mørk chokolade med {% include recipe-amount.html key="olie" %} ml kokosolie. Rør {% include recipe-amount.html key="kaffe" %} tsk stærk kaffe eller {% include recipe-amount.html key="instant" %} tsk instantkaffe i. Lad det køle lidt.
+3. Pisk {% include recipe-amount.html key="aeg" %} æg luftige med {% include recipe-amount.html key="soedning" %} g sødemiddel og evt. {% include recipe-amount.html key="vanilje" %} tsk vaniljeekstrakt.
 4. Vend chokoladeblandingen i æggene.
-5. Tilsæt mandelmel og salt. Rør til en ensartet dej.
+5. Tilsæt {% include recipe-amount.html key="mandelmel" %} g mandelmel og {% include recipe-amount.html key="salt" %} tsk salt. Rør til en ensartet dej.
 6. Hæld i en lille bageform (ca. 15×15 cm) med bagepapir.
 7. Bag i **18-20 minutter** – tjek med tandstik.
 8. Lad brownien køle af, og skær den i det valgte antal stykker.

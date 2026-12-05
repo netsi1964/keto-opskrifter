@@ -10,6 +10,15 @@ servings: 2
 image: assets/images/cremet-kylling-med-porrer.png
 image_alt: Kyllingestykker i cremet porresauce med timian
 image_caption: AI-genereret illustrationsfoto.
+recipe_amounts:
+  kylling: "400"
+  porre: "100"
+  smoer: "20"
+  floede: "150"
+  hvidloeg: "1"
+  hvidloeg-gram: "3"
+  timian: "½"
+  citron: "½"
 ---
 
 Kyllingebrystet brunes først, så det får smag, og simrer derefter færdigt i en cremet sauce med porre, hvidløg, timian og et strejf citron. Retten laves i én pande og serveres som den er.
@@ -18,22 +27,22 @@ Kyllingebrystet brunes først, så det får smag, og simrer derefter færdigt i 
 
 {% include portion-picker.html %}
 
-- <span data-recipe-amount>400</span> g kyllingebryst
-- <span data-recipe-amount>100</span> g porre, renset vægt
-- <span data-recipe-amount>20</span> g smør
-- <span data-recipe-amount>150</span> ml piskefløde, 38 %
-- <span data-recipe-amount>1</span> lille fed hvidløg, ca. <span data-recipe-amount>3</span> g, finthakket
-- <span data-recipe-amount>½</span> tsk tørret timian
-- Fintrevet skal af <span data-recipe-amount>½</span> citron
+- {% include recipe-amount.html key="kylling" %} g kyllingebryst
+- {% include recipe-amount.html key="porre" %} g porre, renset vægt
+- {% include recipe-amount.html key="smoer" %} g smør
+- {% include recipe-amount.html key="floede" %} ml piskefløde, 38 %
+- {% include recipe-amount.html key="hvidloeg" %} lille fed hvidløg, ca. {% include recipe-amount.html key="hvidloeg-gram" %} g, finthakket
+- {% include recipe-amount.html key="timian" %} tsk tørret timian
+- Fintrevet skal af {% include recipe-amount.html key="citron" %} citron
 - Salt og friskkværnet peber
 - Evt. lidt frisk persille til servering
 
-## Fremgangsmåde
+<h2 id="fremgangsmaade">Fremgangsmåde</h2>
 
-1. **0–5 min.:** Flæk porren på langs, skyl jord væk mellem lagene, og skær den i tynde skiver. Skær kyllingen i mundrette stykker på ca. 2–3 cm, og krydr med salt og peber.
-2. **5–10 min.:** Smelt halvdelen af smørret på en stor pande ved middelhøj varme. Brun kyllingen i ca. 2–3 minutter på hver side. Læg den på en ren tallerken; den skal ikke være færdig endnu.
-3. **10–15 min.:** Skru ned til middel varme, og smelt resten af smørret. Steg porren i 4–5 minutter, til den er blød. Rør hvidløg og timian i det sidste minut.
-4. **15–19 min.:** Hæld fløden på, og lad saucen småsimre i 3–4 minutter, til den tykner let. Rør citronskal i.
+1. **0–5 min.:** Flæk porren på langs, skyl jord væk mellem lagene, og skær {% include recipe-amount.html key="porre" %} g renset porre i tynde skiver. Skær {% include recipe-amount.html key="kylling" %} g kyllingebryst i mundrette stykker på ca. 2–3 cm, og krydr med salt og peber.
+2. **5–10 min.:** Smelt halvdelen af de {% include recipe-amount.html key="smoer" %} g smør på en stor pande ved middelhøj varme. Brun kyllingen i ca. 2–3 minutter på hver side. Læg den på en ren tallerken; den skal ikke være færdig endnu.
+3. **10–15 min.:** Skru ned til middel varme, og smelt resten af smørret. Steg porren i 4–5 minutter, til den er blød. Rør {% include recipe-amount.html key="hvidloeg" %} fed hvidløg (ca. {% include recipe-amount.html key="hvidloeg-gram" %} g) og {% include recipe-amount.html key="timian" %} tsk tørret timian i det sidste minut.
+4. **15–19 min.:** Hæld {% include recipe-amount.html key="floede" %} ml piskefløde på, og lad saucen småsimre i 3–4 minutter, til den tykner let. Rør revet skal fra {% include recipe-amount.html key="citron" %} citron i.
 5. **19–25 min.:** Læg kyllingen og eventuel kødsaft tilbage på panden. Lad det småsimre, til kyllingen er helt gennemstegt. Kontrollér gerne, at den tykkeste del når 75 °C; [Fødevarestyrelsen anbefaler, at kylling gennemsteges](https://foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/god-koekkenhygiejne/undgaa-bakterier-og-virus/salmonella-og-campylobacter). Smag saucen til med salt og peber.
 
 ## Næringsindhold pr. portion (ca.)

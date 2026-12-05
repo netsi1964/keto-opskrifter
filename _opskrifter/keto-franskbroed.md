@@ -9,6 +9,18 @@ image_alt: Friskbagt keto-venligt franskbrød med kerner
 image_caption: Luftigt og saftigt keto-venligt franskbrød med kerner
 servings: 1
 servings_unit: brød
+recipe_amounts:
+  mandelmel: "50"
+  solsikke: "40"
+  graeskar: "40"
+  hoerfroe: "20"
+  husk: "3"
+  bagepulver: "2"
+  salt: "1"
+  aeg: "4"
+  creme: "200"
+  eddike: "1"
+  vand: "2"
 ---
 
 > Denne opskrift er inspireret af [keto bollerne fra Ketoliv.dk](https://ketoliv.dk/laekre-keto-boller/), tilpasset som franskbrød bagt i form.
@@ -25,22 +37,22 @@ Dette keto-franskbrød er perfekt som erstatning for almindeligt hvedebrød. Det
 
 ### Tørre ingredienser
 
-- **<span data-recipe-amount>50</span> g** mandelmel
-- **<span data-recipe-amount>40</span> g** solsikkekerner (blend til mel)
-- **<span data-recipe-amount>40</span> g** græskarkerner (blend til mel)
-- **<span data-recipe-amount>20</span> g** hørfrø (blend til mel)
-- **<span data-recipe-amount>3</span> spsk** Fiber Husk (psyllium-frøskaller)
-- **<span data-recipe-amount>2</span> tsk** bagepulver
-- **<span data-recipe-amount>1</span> tsk** salt
+- **{% include recipe-amount.html key="mandelmel" %} g** mandelmel
+- **{% include recipe-amount.html key="solsikke" %} g** solsikkekerner (blend til mel)
+- **{% include recipe-amount.html key="graeskar" %} g** græskarkerner (blend til mel)
+- **{% include recipe-amount.html key="hoerfroe" %} g** hørfrø (blend til mel)
+- **{% include recipe-amount.html key="husk" %} spsk** Fiber Husk (psyllium-frøskaller)
+- **{% include recipe-amount.html key="bagepulver" %} tsk** bagepulver
+- **{% include recipe-amount.html key="salt" %} tsk** salt
 
 ### Våde ingredienser
 
-- **<span data-recipe-amount>4</span>** æg
-- **<span data-recipe-amount>200</span> g** creme fraiche (eller græsk yoghurt 10 %)
-- **<span data-recipe-amount>1</span> spsk** æblecidereddike
-- **<span data-recipe-amount>2</span> dl** kogende vand
+- **{% include recipe-amount.html key="aeg" %}** æg
+- **{% include recipe-amount.html key="creme" %} g** creme fraiche (eller græsk yoghurt 10 %)
+- **{% include recipe-amount.html key="eddike" %} spsk** æblecidereddike
+- **{% include recipe-amount.html key="vand" %} dl** kogende vand
 
-## Fremgangsmåde
+<h2 id="fremgangsmaade">Fremgangsmåde</h2>
 
 ### Forberedelser
 
@@ -49,18 +61,18 @@ Dette keto-franskbrød er perfekt som erstatning for almindeligt hvedebrød. Det
 
 ### Tørre ingredienser
 
-1. Mal solsikkekerner, græskarkerner og hørfrø til fint mel.
-2. Bland mandelmel, de friskmalede kerner, Fiber Husk, bagepulver og salt i en stor skål.
+1. Mal {% include recipe-amount.html key="solsikke" %} g solsikkekerner, {% include recipe-amount.html key="graeskar" %} g græskarkerner og {% include recipe-amount.html key="hoerfroe" %} g hørfrø til fint mel.
+2. Bland {% include recipe-amount.html key="mandelmel" %} g mandelmel, de friskmalede kerner, {% include recipe-amount.html key="husk" %} spsk Fiber Husk, {% include recipe-amount.html key="bagepulver" %} tsk bagepulver og {% include recipe-amount.html key="salt" %} tsk salt i en stor skål.
 
 ### Våde ingredienser
 
-1. Pisk æggene let sammen i en anden skål.
-2. Rør creme fraiche og æblecidereddike i.
+1. Pisk {% include recipe-amount.html key="aeg" %} æg let sammen i en anden skål.
+2. Rør {% include recipe-amount.html key="creme" %} g creme fraiche eller græsk yoghurt og {% include recipe-amount.html key="eddike" %} spsk æblecidereddike i.
 
 ### Dej og form
 
 1. Bland de tørre ingredienser i de våde.
-2. Tilsæt det kogende vand lidt ad gangen, mens du rører. Dejen bliver hurtigt tykkere.
+2. Tilsæt {% include recipe-amount.html key="vand" %} dl kogende vand lidt ad gangen, mens du rører. Dejen bliver hurtigt tykkere.
 3. Lad dejen hvile i **5 minutter**, så fibrene binder væsken.
 4. Fordel dejen i den klargjorte form og glat overfladen med en fugtig dejskraber.
 

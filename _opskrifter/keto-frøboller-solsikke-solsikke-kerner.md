@@ -9,6 +9,15 @@ image_alt: Friskbagte keto-frøboller på bageplade
 image_caption: Lune keto-frøboller bagt med solsikke- og græskarkerner
 servings: 6
 servings_unit: boller
+recipe_amounts:
+  solsikke: "80"
+  graeskar: "40"
+  husk: "1½"
+  bagepulver: "2"
+  salt: "1"
+  aeg: "2"
+  creme: "1,25"
+  olie: "1"
 ---
 
 > Opskriften er inspireret af klassiske keto-boller, men tilpasset med solsikke- og græskarkerner for en fyldig og nøddet smag.
@@ -26,21 +35,21 @@ De er perfekte til morgenmad, frokost eller som en sund snack på farten.
 
 ### Tørre ingredienser
 
-- <span data-recipe-amount>80</span> g solsikkekerner (blend til mel)
-- <span data-recipe-amount>40</span> g græskarkerner (blend til mel)
-- <span data-recipe-amount>1½</span> spsk Fiber Husk (psyllium-frøskaller)
-- <span data-recipe-amount>2</span> tsk bagepulver
-- <span data-recipe-amount>1</span> tsk salt
+- {% include recipe-amount.html key="solsikke" %} g solsikkekerner (blend til mel)
+- {% include recipe-amount.html key="graeskar" %} g græskarkerner (blend til mel)
+- {% include recipe-amount.html key="husk" %} spsk Fiber Husk (psyllium-frøskaller)
+- {% include recipe-amount.html key="bagepulver" %} tsk bagepulver
+- {% include recipe-amount.html key="salt" %} tsk salt
 
 ### Våde ingredienser
 
-- <span data-recipe-amount>2</span> æg
-- <span data-recipe-amount>1,25</span> dl cremefraiche eller græsk yoghurt (10 %)
-- (valgfrit) <span data-recipe-amount>1</span> spsk olivenolie eller smør
+- {% include recipe-amount.html key="aeg" %} æg
+- {% include recipe-amount.html key="creme" %} dl cremefraiche eller græsk yoghurt (10 %)
+- (valgfrit) {% include recipe-amount.html key="olie" %} spsk olivenolie eller smør
 
 ---
 
-## Fremgangsmåde
+<h2 id="fremgangsmaade">Fremgangsmåde</h2>
 
 ### Forberedelser
 
@@ -49,10 +58,10 @@ De er perfekte til morgenmad, frokost eller som en sund snack på farten.
 
 ### Dejen
 
-1. Mal solsikke- og græskarkerner til fint mel.  
-2. Bland frømel, bagepulver, Fiber Husk og salt i en skål.  
-3. Pisk æg og cremefraiche sammen i en anden skål.  
-4. Rør de tørre ingredienser i de våde og tilsæt evt. olie.  
+1. Mal {% include recipe-amount.html key="solsikke" %} g solsikkekerner og {% include recipe-amount.html key="graeskar" %} g græskarkerner til fint mel.
+2. Bland frømelet med {% include recipe-amount.html key="bagepulver" %} tsk bagepulver, {% include recipe-amount.html key="husk" %} spsk Fiber Husk og {% include recipe-amount.html key="salt" %} tsk salt i en skål.
+3. Pisk {% include recipe-amount.html key="aeg" %} æg og {% include recipe-amount.html key="creme" %} dl creme fraiche eller græsk yoghurt sammen i en anden skål.
+4. Rør de tørre ingredienser i de våde og tilsæt evt. {% include recipe-amount.html key="olie" %} spsk olivenolie eller smør.
 5. Lad dejen hvile i 5–10 minutter, så fibrene suger væske.  
 
 ### Formning og bagning

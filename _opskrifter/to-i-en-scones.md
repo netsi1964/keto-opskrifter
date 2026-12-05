@@ -10,6 +10,25 @@ image_caption: De keto-venlige scones blev mere som små pandekager – men smag
 servings: 6
 servings_unit: scones
 servings_note: Antallet gælder pr. variant. Den klassiske version kan give lidt flere, alt efter størrelse.
+recipe_amounts:
+  mandelmel: "2"
+  kokosmel: "1"
+  keto-bagepulver: "1"
+  keto-salt: "1"
+  soedning: "2"
+  keto-aeg: "2"
+  keto-smoer: "50"
+  creme: "2"
+  krydderi: "1"
+  chokolade: "20"
+  hvedemel: "250"
+  klassisk-bagepulver: "2"
+  klassisk-salt: "½"
+  sukker: "2"
+  klassisk-smoer: "75"
+  klassisk-aeg: "1"
+  maelk: "1"
+  vaniljesukker: "1"
 ---
 
 ## Introduktion
@@ -26,38 +45,38 @@ De keto-venlige scones blev ikke som klassiske scones i formen – de ligner mer
 
 ### 🟩 Keto Scones
 
-- <span data-recipe-amount>2</span> dl mandelmel (ikke affedtet)
-- <span data-recipe-amount>1</span> spsk kokosmel
-- <span data-recipe-amount>1</span> tsk bagepulver
-- <span data-recipe-amount>1</span> knsp salt
-- <span data-recipe-amount>2</span> spsk Sukrin Gold (kan udelades)
-- <span data-recipe-amount>2</span> æg
-- <span data-recipe-amount>50</span> g smør (smeltet og let afkølet)
-- <span data-recipe-amount>2</span> spsk creme fraiche (eller græsk yoghurt)
+- {% include recipe-amount.html key="mandelmel" %} dl mandelmel (ikke affedtet)
+- {% include recipe-amount.html key="kokosmel" %} spsk kokosmel
+- {% include recipe-amount.html key="keto-bagepulver" %} tsk bagepulver
+- {% include recipe-amount.html key="keto-salt" %} knsp salt
+- {% include recipe-amount.html key="soedning" %} spsk Sukrin Gold (kan udelades)
+- {% include recipe-amount.html key="keto-aeg" %} æg
+- {% include recipe-amount.html key="keto-smoer" %} g smør (smeltet og let afkølet)
+- {% include recipe-amount.html key="creme" %} spsk creme fraiche (eller græsk yoghurt)
 
 **Valgfrit:**
-- <span data-recipe-amount>1</span> tsk vaniljepulver eller kanel
-- <span data-recipe-amount>20</span> g mørk chokolade (min. 85 %) eller lidt bær
+- {% include recipe-amount.html key="krydderi" %} tsk vaniljepulver eller kanel
+- {% include recipe-amount.html key="chokolade" %} g mørk chokolade (min. 85 %) eller lidt bær
 
 ---
 
 ### 🟦 Klassiske Scones
 
-- <span data-recipe-amount>250</span> g hvedemel
-- <span data-recipe-amount>2</span> tsk bagepulver
-- <span data-recipe-amount>½</span> tsk salt
-- <span data-recipe-amount>2</span> spsk sukker
-- <span data-recipe-amount>75</span> g smør (koldt, i tern)
-- <span data-recipe-amount>1</span> æg
-- <span data-recipe-amount>1</span> dl letmælk
+- {% include recipe-amount.html key="hvedemel" %} g hvedemel
+- {% include recipe-amount.html key="klassisk-bagepulver" %} tsk bagepulver
+- {% include recipe-amount.html key="klassisk-salt" %} tsk salt
+- {% include recipe-amount.html key="sukker" %} spsk sukker
+- {% include recipe-amount.html key="klassisk-smoer" %} g smør (koldt, i tern)
+- {% include recipe-amount.html key="klassisk-aeg" %} æg
+- {% include recipe-amount.html key="maelk" %} dl letmælk
 
 **Valgfrit:**
-- <span data-recipe-amount>1</span> tsk vaniljesukker
+- {% include recipe-amount.html key="vaniljesukker" %} tsk vaniljesukker
 - Lidt rosiner eller chokoladestykker
 
 ---
 
-## Fremgangsmåde
+<h2 id="fremgangsmaade">Fremgangsmåde</h2>
 
 ### Fælles:
 1. Tænd ovnen på 180°C (varmluft).
@@ -66,17 +85,17 @@ De keto-venlige scones blev ikke som klassiske scones i formen – de ligner mer
 ---
 
 ### 🟩 Keto-dej:
-1. Bland mandelmel, kokosmel, bagepulver, salt og evt. sødning og krydderi i en skål.
-2. Pisk æg sammen med smeltet smør og creme fraiche.
-3. Rør det hele sammen og lad dejen hvile 5 minutter.
+1. Bland {% include recipe-amount.html key="mandelmel" %} dl mandelmel, {% include recipe-amount.html key="kokosmel" %} spsk kokosmel, {% include recipe-amount.html key="keto-bagepulver" %} tsk bagepulver og {% include recipe-amount.html key="keto-salt" %} knsp salt. Tilsæt evt. {% include recipe-amount.html key="soedning" %} spsk Sukrin Gold og {% include recipe-amount.html key="krydderi" %} tsk vaniljepulver eller kanel.
+2. Pisk {% include recipe-amount.html key="keto-aeg" %} æg sammen med {% include recipe-amount.html key="keto-smoer" %} g smeltet smør og {% include recipe-amount.html key="creme" %} spsk creme fraiche eller græsk yoghurt.
+3. Rør det hele sammen. Vend evt. {% include recipe-amount.html key="chokolade" %} g mørk chokolade eller lidt bær i, og lad dejen hvile 5 minutter.
 4. Form små, flade boller og læg dem på den ene side af bagepapiret.
 
 ---
 
 ### 🟦 Klassisk-dej:
-1. Bland hvedemel, bagepulver, salt og sukker (og evt. vaniljesukker).
-2. Smuldr smørret i, til det ligner rasp.
-3. Pisk æg og mælk sammen og tilsæt det.
+1. Bland {% include recipe-amount.html key="hvedemel" %} g hvedemel, {% include recipe-amount.html key="klassisk-bagepulver" %} tsk bagepulver, {% include recipe-amount.html key="klassisk-salt" %} tsk salt og {% include recipe-amount.html key="sukker" %} spsk sukker (og evt. {% include recipe-amount.html key="vaniljesukker" %} tsk vaniljesukker).
+2. Smuldr {% include recipe-amount.html key="klassisk-smoer" %} g koldt smør i, til det ligner rasp.
+3. Pisk {% include recipe-amount.html key="klassisk-aeg" %} æg og {% include recipe-amount.html key="maelk" %} dl letmælk sammen og tilsæt det.
 4. Rør kun lige til dejen samler sig.
 5. Form runde scones og læg dem på den anden side af bagepapiret.
 

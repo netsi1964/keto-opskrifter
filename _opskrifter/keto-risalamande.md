@@ -8,6 +8,13 @@ image: assets/images/keto-risalamande.JPG
 image_alt: Keto risalamande
 image_caption: Cremet og klassisk keto risalamande
 servings: 3
+recipe_amounts:
+  hytteost: "200"
+  floede: "2"
+  soedning: "30–40"
+  vanilje: "1"
+  vaniljeerstatning: "1½"
+  mandler: "40"
 ---
 
 # Keto risalamande
@@ -20,12 +27,12 @@ Desserten har et lavt indhold af kulhydrater og et højt indhold af fedt og prot
 
 {% include portion-picker.html %}
 
-- **<span data-recipe-amount>200</span> g** hytteost 4 %
-- **<span data-recipe-amount>2</span> dl** piskefløde 38 %
-- **<span data-recipe-amount>30–40</span> g** Sukrin Melis eller EASIS Perfect Fit
-- **<span data-recipe-amount>1</span>** vaniljestang (kornene)<br>
-  *eller* **<span data-recipe-amount>1½</span> tsk** sukkerfri vaniljeerstatning
-- **<span data-recipe-amount>40</span> g** mandler, grofthakkede
+- **{% include recipe-amount.html key="hytteost" %} g** hytteost 4 %
+- **{% include recipe-amount.html key="floede" %} dl** piskefløde 38 %
+- **{% include recipe-amount.html key="soedning" %} g** Sukrin Melis eller EASIS Perfect Fit
+- **{% include recipe-amount.html key="vanilje" %}** vaniljestang (kornene)<br>
+  *eller* **{% include recipe-amount.html key="vaniljeerstatning" %} tsk** sukkerfri vaniljeerstatning
+- **{% include recipe-amount.html key="mandler" %} g** mandler, grofthakkede
 
 ## Redskaber
 - 2 skåle  
@@ -34,15 +41,15 @@ Desserten har et lavt indhold af kulhydrater og et højt indhold af fedt og prot
 - Kniv og skærebræt  
 - Dejskraber  
 
-## Fremgangsmåde
+<h2 id="fremgangsmaade">Fremgangsmåde</h2>
 
-1. Kom hytteosten i en skål, og blend den helt glat med stavblender eller blender.
+1. Kom {% include recipe-amount.html key="hytteost" %} g hytteost i en skål, og blend den helt glat med stavblender eller blender.
 
-2. Flæk vaniljestangen, og skrab kornene ud. Rør vaniljekornene eller vaniljeerstatningen i hytteosten sammen med sødemidlet.
+2. Rør kornene fra {% include recipe-amount.html key="vanilje" %} vaniljestang eller {% include recipe-amount.html key="vaniljeerstatning" %} tsk sukkerfri vaniljeerstatning i hytteosten sammen med {% include recipe-amount.html key="soedning" %} g Sukrin Melis eller EASIS Perfect Fit.
 
-3. Hak mandlerne groft, og vend dem i hytteostblandingen.
+3. Hak {% include recipe-amount.html key="mandler" %} g mandler groft, og vend dem i hytteostblandingen.
 
-4. Pisk fløden til let og blødt skum i en anden skål.
+4. Pisk {% include recipe-amount.html key="floede" %} dl piskefløde til let og blødt skum i en anden skål.
 
 5. Vend forsigtigt flødeskummet i hytteostmassen ad flere omgange, så desserten forbliver luftig.
 

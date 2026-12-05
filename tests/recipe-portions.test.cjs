@@ -22,21 +22,22 @@ test("scales total nutrition without treating Danish thousands as a decimal", ()
 
 const recipesDir = path.resolve(__dirname, "../_opskrifter");
 for (const name of readdirSync(recipesDir).filter(name => name.endsWith(".md"))) {
-  test(name + " has an original yield and ingredient-only quantities", () => {
+  test(name + " shares every quantity between the ingredient list and method", () => {
     const source = readFileSync(path.join(recipesDir, name), "utf8");
     const [, metadata] = source.match(/^---\n([\s\S]+?)\n---\n/);
     const [, servings] = metadata.match(/^servings: ([1-9]\d?)$/m);
     assert.ok(Number(servings) > 0);
+    const amounts = Object.fromEntries([...metadata.matchAll(/^  ([\p{L}0-9-]+): "([^"]+)"$/gmu)].map(([, key, amount]) => [key, amount]));
     const pickers = [...source.matchAll(/\{% include portion-picker\.html %\}/g)];
     assert.equal(pickers.length, 1);
-    const start = pickers[0].index;
-    const nextHeading = source.slice(start).search(/\n## /);
-    const amounts = [...source.matchAll(/<span data-recipe-amount>([^<]+)<\/span>/g)];
-    assert.ok(amounts.length > 3);
-    for (const match of amounts) {
-      assert.ok(match.index > start && (nextHeading === -1 || match.index < start + nextHeading));
-      assert.notEqual(scaleAmount(match[1], 2), match[1]);
-    }
+    const methodAt = source.indexOf('<h2 id="fremgangsmaade">');
+    assert.ok(methodAt > pickers[0].index);
+    const refs = section => [...section.matchAll(/\{% include recipe-amount\.html key="([^"]+)" %\}/g)].map(([, key]) => key);
+    assert.ok(Object.keys(amounts).length > 3);
+    const ingredients = refs(source.slice(pickers[0].index, methodAt));
+    assert.deepEqual(ingredients.sort(), Object.keys(amounts).sort());
+    assert.deepEqual([...new Set(refs(source.slice(methodAt)))].sort(), ingredients);
+    for (const raw of Object.values(amounts)) assert.notEqual(scaleAmount(raw, 2), raw);
   });
 }
 

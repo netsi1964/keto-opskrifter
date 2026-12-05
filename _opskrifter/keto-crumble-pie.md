@@ -8,6 +8,18 @@ image: assets/images/keto-crumble-pie.png
 image_alt: Keto crumble pie med bær og sprød nøddecrumble
 image_caption: Lun keto crumble pie med bær, bagt uden sukker
 servings: 4
+recipe_amounts:
+  baer: "200"
+  fyld-soedning: "1"
+  vanilje: "1"
+  fyld-kanel: "½"
+  chia: "1"
+  mandelmel: "60"
+  noedder: "40"
+  smoer: "50"
+  topping-soedning: "1"
+  topping-kanel: "½"
+  salt: "1"
 ---
 
 > En klassisk crumble pie i keto-version — sød, sprød og helt uden sukker.  
@@ -26,41 +38,41 @@ Den er nem at bage, og resultatet bliver en sprød og gylden topping over et saf
 
 ### Fyld
 
-- <span data-recipe-amount>200</span> g blandede bær (fx blåbær, hindbær eller brombær)
-- <span data-recipe-amount>1</span> spsk Sukrin Gold eller erythritol
-- <span data-recipe-amount>1</span> tsk vaniljeekstrakt
-- <span data-recipe-amount>½</span> tsk kanel
-- <span data-recipe-amount>1</span> tsk chiafrø (valgfrit, for tykkere konsistens)
+- {% include recipe-amount.html key="baer" %} g blandede bær (fx blåbær, hindbær eller brombær)
+- {% include recipe-amount.html key="fyld-soedning" %} spsk Sukrin Gold eller erythritol
+- {% include recipe-amount.html key="vanilje" %} tsk vaniljeekstrakt
+- {% include recipe-amount.html key="fyld-kanel" %} tsk kanel
+- {% include recipe-amount.html key="chia" %} tsk chiafrø (valgfrit, for tykkere konsistens)
 
 ### Crumble
 
-- <span data-recipe-amount>60</span> g mandelmel (ikke fedtreduceret)  ([* - tip til at lave mel selv](https://netsi1964.github.io/keto-opskrifter/blog/lav-dit-eget-keto-mel/))
-- <span data-recipe-amount>40</span> g hakkede nødder (fx mandler, valnødder eller pecan)
-- <span data-recipe-amount>50</span> g smør (koldt, i tern)
-- <span data-recipe-amount>1</span> spsk Sukrin Gold eller erythritol
-- <span data-recipe-amount>½</span> tsk kanel
-- <span data-recipe-amount>1</span> nip salt
+- {% include recipe-amount.html key="mandelmel" %} g mandelmel (ikke fedtreduceret)  ([* - tip til at lave mel selv](https://netsi1964.github.io/keto-opskrifter/blog/lav-dit-eget-keto-mel/))
+- {% include recipe-amount.html key="noedder" %} g hakkede nødder (fx mandler, valnødder eller pecan)
+- {% include recipe-amount.html key="smoer" %} g smør (koldt, i tern)
+- {% include recipe-amount.html key="topping-soedning" %} spsk Sukrin Gold eller erythritol
+- {% include recipe-amount.html key="topping-kanel" %} tsk kanel
+- {% include recipe-amount.html key="salt" %} nip salt
 
 ---
 
-## Fremgangsmåde
+<h2 id="fremgangsmaade">Fremgangsmåde</h2>
 
 ### Forberedelser
 
 1. **00:00** Tænd ovnen på **180 °C varmluft**.  
-2. **00:01** Tag smørret ud af køleskabet, så det bliver lidt blødere.
+2. **00:01** Tag {% include recipe-amount.html key="smoer" %} g smør ud af køleskabet, så det bliver lidt blødere.
 3. **00:03** Find et **ildfast fad (ca. 18×18 cm)** og sæt det klar.  
 
 ### Fyldet
 
-1. **00:04** Kom bærrene i fadet.
-2. **00:05** Drys med sødemidlet til fyldet, vaniljeekstrakt, kanel og evt. chiafrø.
+1. **00:04** Kom {% include recipe-amount.html key="baer" %} g bær i fadet.
+2. **00:05** Drys med {% include recipe-amount.html key="fyld-soedning" %} spsk sødemiddel, {% include recipe-amount.html key="vanilje" %} tsk vaniljeekstrakt, {% include recipe-amount.html key="fyld-kanel" %} tsk kanel og evt. {% include recipe-amount.html key="chia" %} tsk chiafrø.
 3. **00:06** Vend det hele sammen, så bærrene dækkes jævnt.  
 
 ### Crumble
 
-1. **00:07** Bland mandelmel, hakkede nødder, sødemidlet til crumblen, kanel og salt i en skål.
-2. **00:09** Tilsæt smørret i tern.
+1. **00:07** Bland {% include recipe-amount.html key="mandelmel" %} g mandelmel, {% include recipe-amount.html key="noedder" %} g hakkede nødder, {% include recipe-amount.html key="topping-soedning" %} spsk sødemiddel, {% include recipe-amount.html key="topping-kanel" %} tsk kanel og {% include recipe-amount.html key="salt" %} nip salt i en skål.
+2. **00:09** Tilsæt de {% include recipe-amount.html key="smoer" %} g smør i tern.
 3. **00:10** Gnid smørret ind med fingrene, til dejen ligner groft sand med små klumper.  
 
 ### Samling og bagning

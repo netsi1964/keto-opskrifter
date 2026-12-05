@@ -7,34 +7,42 @@ image: assets/images/avocado-lime-dessert-med-valnødder.jpg
 image_alt: Avocado-lime dessert med valnødder
 image_caption: Avocado-lime dessert med valnødder
 servings: 3
+recipe_amounts:
+  avocado: "1"
+  avocado-gram: "150"
+  floede: "2"
+  hermesetas: "15"
+  vanilje: "1½"
+  lime: "½"
+  valnoedder: "30"
 ---
 
 ## Ingredienser
 
 {% include portion-picker.html %}
 
-- <span data-recipe-amount>1</span> moden avocado (ca. <span data-recipe-amount>150</span> g uden skal og sten)
-- <span data-recipe-amount>2</span> dl piskefløde
-- <span data-recipe-amount>15</span> dråber Hermesetas (flydende sødemiddel)
-- <span data-recipe-amount>1½</span> tsk vaniljepulver
-- Saft af <span data-recipe-amount>½</span> økologisk lime
-- <span data-recipe-amount>30</span> g valnødder (grofthakkede, ca. 10 g pr. person)
+- {% include recipe-amount.html key="avocado" %} moden avocado (ca. {% include recipe-amount.html key="avocado-gram" %} g uden skal og sten)
+- {% include recipe-amount.html key="floede" %} dl piskefløde
+- {% include recipe-amount.html key="hermesetas" %} dråber Hermesetas (flydende sødemiddel)
+- {% include recipe-amount.html key="vanilje" %} tsk vaniljepulver
+- Saft af {% include recipe-amount.html key="lime" %} økologisk lime
+- {% include recipe-amount.html key="valnoedder" %} g valnødder (grofthakkede, ca. 10 g pr. person)
 
 ---
 
-## Fremgangsmåde
+<h2 id="fremgangsmaade">Fremgangsmåde</h2>
 
 1. **Blend avocado**  
-   Kom avocadokødet i en foodprocessor eller minihakker sammen med limesaft. Blend til det er helt cremet.
+   Kom kødet fra {% include recipe-amount.html key="avocado" %} moden avocado (ca. {% include recipe-amount.html key="avocado-gram" %} g) i en foodprocessor eller minihakker sammen med saften fra {% include recipe-amount.html key="lime" %} lime. Blend til det er helt cremet.
 
 2. **Pisk flødeskum**  
-   Pisk fløden i en skål sammen med vaniljepulver og Hermesetas til let og luftig skum.
+   Pisk {% include recipe-amount.html key="floede" %} dl piskefløde med {% include recipe-amount.html key="vanilje" %} tsk vaniljepulver og {% include recipe-amount.html key="hermesetas" %} dråber flydende Hermesetas til let og luftigt skum.
 
 3. **Fold sammen**  
    Vend flødeskummet forsigtigt i den blendede avocado, til det er ensartet. Smag til med evt. lidt mere sødemiddel.
 
 4. **Anretning**  
-   Fordel cremen i små dessertglas. Top med de grofthakkede valnødder.
+   Fordel cremen i små dessertglas. Top med {% include recipe-amount.html key="valnoedder" %} g grofthakkede valnødder.
 
 5. **Servering og nydelse**  
    Server straks – gerne let afkølet.  
