@@ -92,10 +92,10 @@ Perfekt som dessert eller hyggestund på en kølig dag.
     </thead>
     <tbody class="divide-y divide-gray-200">
       <tr>
-        <td class="px-6 py-4 text-sm text-gray-900">Hele portionen (4 pers.)</td>
-        <td class="px-6 py-4 text-sm text-gray-900 text-right">24 g</td>
-        <td class="px-6 py-4 text-sm text-gray-900 text-right">96 g</td>
-        <td class="px-6 py-4 text-sm text-gray-900 text-right">28 g</td>
+        <td class="px-6 py-4 text-sm text-gray-900">I alt (<span data-recipe-yield="portion|portioner">4 portioner</span>)</td>
+        <td class="px-6 py-4 text-sm text-gray-900 text-right"><span data-nutrition-total="24">24</span> g</td>
+        <td class="px-6 py-4 text-sm text-gray-900 text-right"><span data-nutrition-total="96">96</span> g</td>
+        <td class="px-6 py-4 text-sm text-gray-900 text-right"><span data-nutrition-total="28">28</span> g</td>
       </tr>
       <tr class="bg-gray-50">
         <td class="px-6 py-4 text-sm text-gray-900">Per portion</td>

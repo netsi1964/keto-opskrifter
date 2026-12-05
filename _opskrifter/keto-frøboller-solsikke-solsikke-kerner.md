@@ -80,10 +80,10 @@ De er perfekte til morgenmad, frokost eller som en sund snack på farten.
     </thead>
     <tbody class="divide-y divide-gray-200">
       <tr>
-        <td class="px-6 py-4 text-sm text-gray-900">Hele portionen (6 boller)</td>
-        <td class="px-6 py-4 text-sm text-gray-900 text-right">15 g</td>
-        <td class="px-6 py-4 text-sm text-gray-900 text-right">84 g</td>
-        <td class="px-6 py-4 text-sm text-gray-900 text-right">51 g</td>
+        <td class="px-6 py-4 text-sm text-gray-900">I alt (<span data-recipe-yield="bolle|boller">6 boller</span>)</td>
+        <td class="px-6 py-4 text-sm text-gray-900 text-right"><span data-nutrition-total="15">15</span> g</td>
+        <td class="px-6 py-4 text-sm text-gray-900 text-right"><span data-nutrition-total="84">84</span> g</td>
+        <td class="px-6 py-4 text-sm text-gray-900 text-right"><span data-nutrition-total="51">51</span> g</td>
       </tr>
       <tr class="bg-gray-50">
         <td class="px-6 py-4 text-sm text-gray-900">Per bolle</td>

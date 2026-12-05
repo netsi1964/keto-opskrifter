@@ -47,7 +47,7 @@ Kyllingebrystet brunes først, så det får smag, og simrer derefter færdigt i 
 | Kostfibre | 1,7 g |
 | Netto-kulhydrat | 5,5 g |
 
-Overslaget er for 2 portioner og bruger standardværdier for råvarerne fra [DTU Frida](https://frida.fooddata.dk/) samt en typisk dansk deklaration for piskefløde. Danske/EU-værdier for tilgængeligt kulhydrat er allerede uden kostfibre, så fibrene trækkes ikke fra igen. Tjek etiketten på dine egne varer, hvis den afviger.
+Overslaget pr. portion bruger standardværdier for råvarerne fra [DTU Frida](https://frida.fooddata.dk/) samt en typisk dansk deklaration for piskefløde. Danske/EU-værdier for tilgængeligt kulhydrat er allerede uden kostfibre, så fibrene trækkes ikke fra igen. Tjek etiketten på dine egne varer, hvis den afviger.
 
 ## Keto-tip
 

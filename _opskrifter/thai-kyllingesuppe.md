@@ -50,7 +50,7 @@ En utrolig smagfuld og nem thailandsk kyllingesuppe, der er både mættende og k
 
 ## Tips
 
-- Suppen giver ca. **6 generøse portioner**.
+- Server suppen i generøse portioner.
 - For en stærkere suppe, tilsæt mere rød karrypasta.
 - Kan opbevares i køleskab i 3-4 dage og genopvarmes forsigtigt.
 - Hvis du ikke har ingefær- eller citrongræspasta, kan du bruge friskrevet ingefær og finthakket frisk citrongræs.

@@ -56,17 +56,17 @@ Desserten har et lavt indhold af kulhydrater og et højt indhold af fedt og prot
 - Smager bedst helt kold
 - Let at justere i sødme uden at påvirke blodsukkeret nævneværdigt
 
-## Næringsindhold (ca. – hele opskriften)
+## Næringsindhold (ca. i alt: <span data-recipe-yield="portion|portioner">3 portioner</span>)
 
 | Næringsstof | Gram | Andel |
 |------------|------|-------|
-| Fedt | **110 g** | **72 %** |
-| Protein | **40 g** | **22 %** |
-| Kulhydrater (netto) | **10 g** | **6 %** |
-| Kostfibre | **6 g** | – |
-| Energi | **ca. 1.300 kcal** | **100 %** |
+| Fedt | **<span data-nutrition-total="110">110</span> g** | **72 %** |
+| Protein | **<span data-nutrition-total="40">40</span> g** | **22 %** |
+| Kulhydrater (netto) | **<span data-nutrition-total="10">10</span> g** | **6 %** |
+| Kostfibre | **<span data-nutrition-total="6">6</span> g** | – |
+| Energi | **ca. <span data-nutrition-total="1300">1.300</span> kcal** | **100 %** |
 
-### Pr. portion (3 portioner)
+### Pr. portion
 - Kalorier: **ca. 430 kcal**
 - Protein: **13 g**
 - Fedt: **36 g**

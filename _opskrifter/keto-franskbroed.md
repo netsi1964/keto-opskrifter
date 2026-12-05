@@ -90,13 +90,13 @@ Dette keto-franskbrød er perfekt som erstatning for almindeligt hvedebrød. Det
     </thead>
     <tbody class="divide-y divide-gray-200">
       <tr>
-        <td class="px-6 py-4 text-sm text-gray-900">Hele franskbrødet</td>
-        <td class="px-6 py-4 text-sm text-gray-900 text-right">**30 g**</td>
-        <td class="px-6 py-4 text-sm text-gray-900 text-right">**175 g**</td>
-        <td class="px-6 py-4 text-sm text-gray-900 text-right">**78 g**</td>
+        <td class="px-6 py-4 text-sm text-gray-900">I alt (<span data-recipe-yield="brød|brød">1 brød</span>)</td>
+        <td class="px-6 py-4 text-sm text-gray-900 text-right"><span data-nutrition-total="30">30</span> g</td>
+        <td class="px-6 py-4 text-sm text-gray-900 text-right"><span data-nutrition-total="175">175</span> g</td>
+        <td class="px-6 py-4 text-sm text-gray-900 text-right"><span data-nutrition-total="78">78</span> g</td>
       </tr>
       <tr class="bg-gray-50">
-        <td class="px-6 py-4 text-sm text-gray-900">Per skive (ved 14 skiver)</td>
+        <td class="px-6 py-4 text-sm text-gray-900">Pr. skive (14 skiver pr. brød)</td>
         <td class="px-6 py-4 text-sm text-gray-900 text-right">**2,1 g**</td>
         <td class="px-6 py-4 text-sm text-gray-900 text-right">**12,5 g**</td>
         <td class="px-6 py-4 text-sm text-gray-900 text-right">**5,6 g**</td>

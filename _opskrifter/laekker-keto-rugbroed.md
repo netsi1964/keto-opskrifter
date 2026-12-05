@@ -70,17 +70,17 @@ Brødet er særligt velegnet til personer med type 2-diabetes, da det har et meg
 - Fryses bedst i skiver
 - Særligt velegnet ristet med smør, æg eller fed fisk
 
-## Næringsindhold (ca. – hele brødet)
+## Næringsindhold (ca. i alt: <span data-recipe-yield="brød|brød">1 brød</span>)
 
 | Næringsstof | Gram | Andel |
 |------------|------|-------|
-| Fedt | **132 g** | **73 %** |
-| Protein | **70 g** | **17 %** |
-| Kulhydrater (netto) | **14 g** | **3 %** |
-| Kostfibre | **40 g** | – |
-| Energi | **ca. 1.620 kcal** | **100 %** |
+| Fedt | **<span data-nutrition-total="132">132</span> g** | **73 %** |
+| Protein | **<span data-nutrition-total="70">70</span> g** | **17 %** |
+| Kulhydrater (netto) | **<span data-nutrition-total="14">14</span> g** | **3 %** |
+| Kostfibre | **<span data-nutrition-total="40">40</span> g** | – |
+| Energi | **ca. <span data-nutrition-total="1620">1.620</span> kcal** | **100 %** |
 
-### Pr. skive (10 skiver á ca. 50 g)
+### Pr. skive (10 skiver pr. brød, à ca. 50 g)
 - Kalorier: **160–165 kcal**
 - Protein: **7 g**
 - Fedt: **13 g**

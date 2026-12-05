@@ -28,6 +28,12 @@
     }).join("–");
   }
 
+  const nutritionNumber = new Intl.NumberFormat("da-DK", { maximumFractionDigits: 1 });
+
+  function scaleNutrition(original, base, factor) {
+    return factor === 1 || !Number.isFinite(base) ? original : nutritionNumber.format(base * factor);
+  }
+
   function setup(control) {
     const original = Number(control.dataset.originalServings);
     const input = control.querySelector("input");
@@ -37,6 +43,10 @@
     const recipe = control.closest(".recipe-body");
     const quantities = Array.from(recipe.querySelectorAll("[data-recipe-amount]"), el => [el, el.textContent]);
     if (!quantities.length) return;
+    const totals = Array.from(recipe.querySelectorAll("[data-nutrition-total]"), el =>
+      [el, el.textContent, Number(el.dataset.nutritionTotal)]);
+    const yields = Array.from(recipe.querySelectorAll("[data-recipe-yield]"), el =>
+      [el, ...el.dataset.recipeYield.split("|")]);
     const steps = [...control.querySelectorAll("[data-portion-step]")];
     const reset = control.querySelector("[data-portion-reset]");
     const note = control.querySelector("[data-portion-note]");
@@ -48,9 +58,14 @@
       input.value = String(value);
       steps[0].disabled = value <= start;
       steps[1].disabled = value >= end;
-      quantities.forEach(([el, raw]) => { el.textContent = scaleAmount(raw, value / original); });
+      const factor = value / original;
+      quantities.forEach(([el, raw]) => { el.textContent = scaleAmount(raw, factor); });
+      totals.forEach(([el, raw, base]) => { el.textContent = scaleNutrition(raw, base, factor); });
+      yields.forEach(([el, singular, plural]) => {
+        el.textContent = value + " " + (value === 1 ? singular : plural);
+      });
       note.hidden = value === original;
-      if (announce) status.textContent = "Ingrediensmængder opdateret. Antal: " + value + ".";
+      if (announce) status.textContent = "Mængder opdateret. Antal: " + value + ".";
     }
 
     steps.forEach(button => button.addEventListener("click", () => update(current + Number(button.dataset.portionStep))));
@@ -68,6 +83,6 @@
     control.hidden = false;
   }
 
-  if (typeof module !== "undefined" && module.exports) module.exports = { scaleAmount, setup };
+  if (typeof module !== "undefined" && module.exports) module.exports = { scaleAmount, scaleNutrition, setup };
   if (typeof document !== "undefined") document.querySelectorAll("[data-portion-control]").forEach(setup);
 })();

@@ -2,7 +2,7 @@ const assert = require("node:assert/strict");
 const { readFileSync, readdirSync } = require("node:fs");
 const path = require("node:path");
 const test = require("node:test");
-const { scaleAmount } = require("../assets/js/recipe-portions");
+const { scaleAmount, scaleNutrition } = require("../assets/js/recipe-portions");
 
 test("scales Danish decimals, fractions and ranges from their original amounts", () => {
   for (const [amount, multiplier, expected] of [
@@ -12,6 +12,12 @@ test("scales Danish decimals, fractions and ranges from their original amounts",
     ["400", 2 / 3, "266⅔"], ["30–40", 1, "30–40"],
     ["1", 1 / 7, "0,143"], ["1/0", 2, "1/0"], ["efter behov", 2, "efter behov"],
   ]) assert.equal(scaleAmount(amount, multiplier), expected);
+});
+
+test("scales total nutrition without treating Danish thousands as a decimal", () => {
+  assert.equal(scaleNutrition("1.300", 1300, 2), "2.600");
+  assert.equal(scaleNutrition("110", 110, 1 / 3), "36,7");
+  assert.equal(scaleNutrition("1.300", 1300, 1), "1.300");
 });
 
 const recipesDir = path.resolve(__dirname, "../_opskrifter");
@@ -33,3 +39,21 @@ for (const name of readdirSync(recipesDir).filter(name => name.endsWith(".md")))
     }
   });
 }
+
+const expectedTotals = {
+  "keto-risalamande.md": 5,
+  "laekker-keto-rugbroed.md": 5,
+  "keto-franskbroed.md": 3,
+  "keto-crumble-pie.md": 3,
+  "keto-frøboller-solsikke-solsikke-kerner.md": 3,
+};
+
+test("only total nutrition quantities are marked on the five recipes with totals", () => {
+  for (const name of readdirSync(recipesDir).filter(name => name.endsWith(".md"))) {
+    const source = readFileSync(path.join(recipesDir, name), "utf8");
+    const matches = [...source.matchAll(/data-nutrition-total="(\d+)">([\d.]+)<\/span> (g|kcal)/g)];
+    assert.equal(matches.length, expectedTotals[name] ?? 0, name);
+    assert.equal((source.match(/data-recipe-yield=/g) || []).length, Number(name in expectedTotals), name);
+    for (const [, base, display] of matches) assert.equal(base, display.replaceAll(".", ""), name);
+  }
+});
