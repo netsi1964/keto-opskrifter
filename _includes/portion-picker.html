@@ -10,7 +10,7 @@
     </div>
     <button class="recipe-portions__reset" type="button" data-portion-reset>Nulstil</button>
   </div>
-  <a class="recipe-portions__jump" href="#fremgangsmaade">Gå til fremgangsmåden ↓</a>
+  <a class="recipe-portions__jump" href="{{ page.url | relative_url }}#fremgangsmaade">Gå til fremgangsmåden ↓</a>
   {% if page.servings_note %}
   <p class="recipe-portions__note">{{ page.servings_note | escape }}</p>
   {% endif %}
